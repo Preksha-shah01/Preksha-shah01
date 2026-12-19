@@ -12,6 +12,24 @@ I’m especially interested in **AI and machine learning** projects that help pe
 
 ## GitHub activity
 
+[![GitHub contributions, active days, streaks, public repositories and followers](github-stats.svg)](https://github.com/Preksha-shah01?tab=overview)
+
+<sub>Daily contributions and weekly totals from GitHub’s contribution calendar. Streaks count consecutive active days within the displayed period. The card checks for changes every 15 minutes.</sub>
+
+**[Achievements ↗](https://github.com/Preksha-shah01?tab=achievements)**
+
+## LeetCode
+
+[![LeetCode ranking, problems solved by difficulty and submission heatmap for preksha_shah01](https://leetcard.jacoblin.cool/preksha_shah01?theme=dark&ext=heatmap)](https://leetcode.com/u/preksha_shah01/)
+
+<sub>[View my LeetCode profile](https://leetcode.com/u/preksha_shah01/) · [LeetCode Stats Card](https://github.com/JacobLinCool/LeetCode-Stats-Card) · Cached results may take time to refresh.</sub>
+
+<details>
+<summary>Activity archive · 19 December 2026</summary>
+
+
+### GitHub snapshot
+
 **172** contributions in the past year &nbsp; · &nbsp; **12 days** longest streak &nbsp; · &nbsp; **1 day** current streak
 
 [21 public repositories](https://github.com/Preksha-shah01?tab=repositories) &nbsp; · &nbsp; [5 followers](https://github.com/Preksha-shah01?tab=followers) &nbsp; · &nbsp; [15 following](https://github.com/Preksha-shah01?tab=following)
@@ -24,7 +42,7 @@ I’m especially interested in **AI and machine learning** projects that help pe
 
 **[Achievements ↗](https://github.com/Preksha-shah01?tab=achievements)** &nbsp; Pull Shark ×2 · YOLO
 
-## LeetCode
+### LeetCode snapshot
 
 [**preksha_shah01 ↗**](https://leetcode.com/u/preksha_shah01/) &nbsp; · &nbsp; **266** solved &nbsp; · &nbsp; **91.33%** acceptance &nbsp; · &nbsp; Rank **635,983**
 
@@ -36,11 +54,13 @@ I’m especially interested in **AI and machine learning** projects that help pe
 
 [4 badges](https://leetcode.com/u/preksha_shah01/) · Most recent **100 Days Badge 2026**
 
+</details>
+
 ## LinkedIn
 
 [Preksha Shah ↗](https://www.linkedin.com/in/preksha-shah-3356a5329/) &nbsp; · &nbsp; **1,079** followers &nbsp; · &nbsp; **500+** connections
 
-<sub>Profile statistics recorded on 19 December 2026.</sub>
+<sub>LinkedIn statistics recorded on 19 December 2026.</sub>
 
 ## My goal
 

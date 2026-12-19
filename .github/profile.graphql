@@ -1,0 +1,13 @@
+query Profile {
+  user(login: "Preksha-shah01") {
+    repositories(privacy: PUBLIC, ownerAffiliations: OWNER) { totalCount }
+    followers { totalCount }
+    following { totalCount }
+    contributionsCollection {
+      contributionCalendar {
+        totalContributions
+        weeks { contributionDays { date contributionCount weekday } }
+      }
+    }
+  }
+}
