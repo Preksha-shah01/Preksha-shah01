@@ -12,13 +12,15 @@ I’m especially interested in **AI and machine learning** projects that help pe
 
 ## GitHub activity
 
-**158** contributions in the past year &nbsp; · &nbsp; **12 days** longest streak in the calendar &nbsp; · &nbsp; **0 days** current streak
+**172** contributions in the past year &nbsp; · &nbsp; **12 days** longest streak &nbsp; · &nbsp; **1 day** current streak
 
 [21 public repositories](https://github.com/Preksha-shah01?tab=repositories) &nbsp; · &nbsp; [5 followers](https://github.com/Preksha-shah01?tab=followers) &nbsp; · &nbsp; [15 following](https://github.com/Preksha-shah01?tab=following)
 
-[![Daily contributions and weekly totals, followed by language breakdowns for 21 repositories and 116 commits](activity.svg)](https://github.com/Preksha-shah01?tab=overview)
+[147 indexed public commits](https://github.com/search?q=author%3APreksha-shah01&type=commits), including **20** across **3** projects outside my account.
 
-<sub>14 Dec 2025 – 19 Dec 2026 · The blue line shows weekly contributions. Both charts group public repositories by their primary language. The commit chart counts my 116 indexed commits in those repositories.</sub>
+[![Daily and weekly contributions, languages across 24 public projects, and 147 commits grouped by primary project language](activity.svg)](https://github.com/Preksha-shah01?tab=overview)
+
+<sub>14 Dec 2025 – 19 Dec 2026 · The blue line shows weekly contributions. The language charts cover all available public history. Each project can include several languages. Each commit counts once under its repository’s primary language.</sub>
 
 **[Achievements ↗](https://github.com/Preksha-shah01?tab=achievements)** &nbsp; Pull Shark ×2 · YOLO
 
