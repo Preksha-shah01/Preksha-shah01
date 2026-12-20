@@ -12,7 +12,13 @@ def render(user):
     days = [d for w in weeks for d in w["contributionDays"]]
     dates = [date.fromisoformat(d["date"]) for d in days]
     counts = [d["contributionCount"] for d in days]
-    if not 365 <= len(days) <= 373 or sum(counts) != calendar["totalContributions"]:
+    if not 365 <= len(days) <= 373 or any(n < 0 for n in counts):
+        raise ValueError("Incomplete calendar")
+    # GitHub can include contributions outside the visible calendar cells.
+    total = calendar["totalContributions"]
+    if total != sum(counts):
+        print(f"GitHub reports {total} contributions; visible days sum to {sum(counts)}", file=sys.stderr)
+    if total < 0:
         raise ValueError("Incomplete calendar")
     if any(b - a != timedelta(days=1) for a, b in zip(dates, dates[1:])):
         raise ValueError("Calendar contains missing days")
@@ -33,7 +39,7 @@ def render(user):
                       **{"font-size": str(size)}).text = str(value)
 
     rect(0, 0, 900, 348, "#0d1117", 12)
-    stats = [("Contributions", sum(counts)), ("Active days", sum(n > 0 for n in counts)),
+    stats = [("Contributions", total), ("Active days", sum(n > 0 for n in counts)),
              ("Current streak", f"{run} days" if run != 1 else "1 day"),
              ("Longest streak", f"{longest} days" if longest != 1 else "1 day")]
     for i, (label, value) in enumerate(stats):

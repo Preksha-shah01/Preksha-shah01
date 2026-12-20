@@ -14,7 +14,11 @@ I’m especially interested in **AI and machine learning** projects that help pe
 
 [![GitHub contributions, active days, streaks, public repositories and followers](github-stats.svg)](https://github.com/Preksha-shah01?tab=overview)
 
-<sub>Daily contributions and weekly totals from GitHub’s contribution calendar. Streaks count consecutive active days within the displayed period. The card checks for changes every 15 minutes.</sub>
+<sub>Daily contributions and weekly totals from GitHub’s contribution calendar. Streaks count consecutive active days within the displayed period. GitHub reports the total separately from daily counts. Updates are scheduled every 15 minutes and may be delayed.</sub>
+
+[![Languages across public projects and indexed commits by primary project language](languages.svg)](https://github.com/search?q=author%3APreksha-shah01&type=commits)
+
+<sub>Includes my public repositories and projects where GitHub indexes my commits. Each project can use several languages. Each commit counts once under its project’s primary language.</sub>
 
 **[Achievements ↗](https://github.com/Preksha-shah01?tab=achievements)**
 
@@ -39,6 +43,10 @@ I’m especially interested in **AI and machine learning** projects that help pe
 [![Daily and weekly contributions, languages across 24 public projects, and 147 commits grouped by primary project language](activity.svg)](https://github.com/Preksha-shah01?tab=overview)
 
 <sub>14 Dec 2025 – 19 Dec 2026 · The blue line shows weekly contributions. The language charts cover all available public history. Each project can include several languages. Each commit counts once under its repository’s primary language.</sub>
+
+[![Languages across public projects and indexed commits by primary project language](languages.svg)](https://github.com/search?q=author%3APreksha-shah01&type=commits)
+
+<sub>Includes my public repositories and projects where GitHub indexes my commits. Each project can use several languages. Each commit counts once under its project’s primary language.</sub>
 
 **[Achievements ↗](https://github.com/Preksha-shah01?tab=achievements)** &nbsp; Pull Shark ×2 · YOLO
 

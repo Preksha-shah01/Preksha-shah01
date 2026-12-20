@@ -5,7 +5,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths-ignore: [github-stats.svg]
+    paths-ignore: [github-stats.svg, languages.svg]
 
 permissions:
   contents: write
@@ -20,20 +20,31 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 4
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
         with:
           ref: main
       - name: Render public GitHub contributions
+        id: calendar
+        continue-on-error: true
         env:
           GH_TOKEN: ${{ github.token }}
         shell: bash
         run: |
           gh api graphql -f query="$(cat .github/profile.graphql)" | python3 .github/render.py
-      - name: Publish only when the card changes
+      - name: Refresh project languages and indexed commits
+        id: languages
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 .github/languages.py
+      - name: Publish updated charts
         run: |
-          git add github-stats.svg
+          git add github-stats.svg languages.svg
           if git diff --cached --quiet; then exit 0; fi
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git commit -m 'Refresh GitHub activity card'
           git push origin HEAD:main
+      - name: Report any failed refresh
+        if: steps.calendar.outcome == 'failure' || steps.languages.outcome == 'failure'
+        run: exit 1
