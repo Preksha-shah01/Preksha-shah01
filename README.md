@@ -4,7 +4,7 @@ I build web apps that help people find what they need, whether that’s a classm
 
 I’m especially interested in **AI and machine learning** projects that help people make sense of text. One question I’d like to explore is how a job matcher can explain *why* it recommends a role and show which skills to work on next.
 
-[Gmail](mailto:prekshashah0108@gmail.com) &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/preksha-shah-3356a5329/) &nbsp; · &nbsp; [GitHub](https://github.com/Preksha-shah01)
+[Gmail](https://mail.google.com/mail/?view=cm&fs=1&to=prekshashah0108%40gmail.com) &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/preksha-shah-3356a5329/) &nbsp; · &nbsp; [GitHub](https://github.com/Preksha-shah01)
 
 ## Tech stack
 
