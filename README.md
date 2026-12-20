@@ -20,9 +20,9 @@ I’m especially interested in **AI and machine learning** projects that help pe
 
 ## LeetCode
 
-[![LeetCode ranking, problems solved by difficulty and submission heatmap for preksha_shah01](https://leetcard.jacoblin.cool/preksha_shah01?theme=dark&ext=heatmap)](https://leetcode.com/u/preksha_shah01/)
+<a href="https://leetcode.com/u/preksha_shah01/"><img src="https://leetcard.jacoblin.cool/preksha_shah01?theme=dark&amp;ext=heatmap" width="100%" alt="LeetCode stats for preksha_shah01, including rank, problems solved and submission heatmap"></a>
 
-<sub>[View my LeetCode profile](https://leetcode.com/u/preksha_shah01/) · [LeetCode Stats Card](https://github.com/JacobLinCool/LeetCode-Stats-Card) · Cached results may take time to refresh.</sub>
+<sub><a href="https://leetcode.com/u/preksha_shah01/">View my LeetCode stats ↗</a> · Cached results may take time to refresh.</sub>
 
 <details>
 <summary>Activity archive · 19 December 2026</summary>
